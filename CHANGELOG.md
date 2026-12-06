@@ -1,0 +1,1 @@
+- 2026-12-04: Added GET /stats with total notes and counts per tag.
